@@ -4029,6 +4029,26 @@ body{
     display:none;
 }
 
+@media (min-width:769px){
+
+    .vertical-text br{
+        display:none;
+    }
+
+}
+
+@media (min-width:769px){
+
+    .vertical-text{
+        writing-mode: horizontal-tb;
+    }
+
+    .vertical-text br{
+        display:none;
+    }
+
+}
+
 /* 광고 이미지 */
 [class^="bg-webp"]{
     position:absolute !important;
@@ -4148,3 +4168,78 @@ body{
     }
 
 }
+
+@media (max-width:768px){
+
+    .intro-img{
+        width:100%;
+        max-width:none;
+    }
+
+}
+
+.intro{
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.vertical-text{
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+@media screen and (min-width:769px){
+
+    .vertical-text{
+        writing-mode: horizontal-tb !important;
+        text-orientation: mixed !important;
+    }
+
+    .vertical-text br{
+        display:none;
+    }
+
+}
+
+.text-mobile{
+    display:none;
+}
+
+.text-web{
+    display:block;
+    font-size:18px;
+    line-height:2.4;
+    text-align:left;
+    word-break:keep-all;
+}
+
+@media (max-width:768px){
+
+    .text-web{
+        display:none;
+
+    }
+
+    .text-mobile{
+        display:block;
+        writing-mode:vertical-rl;
+        text-orientation:mixed;
+
+        font-size:15px;
+        line-height:2;
+        letter-spacing:2px;
+        margin:0 auto;
+        padding:0;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .text-mobile{
+        writing-mode: vertical-rl;
+        height: 1000px;
+    }
+
+}
+
